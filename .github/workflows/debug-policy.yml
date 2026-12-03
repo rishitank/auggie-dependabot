@@ -20,7 +20,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: rishitank/auggie-dependabot/.github/workflows/auggie.yml@3c6ddf45a913fd523a834f0d7ab22dc86113f1d3 # main
+    uses: rishitank/auggie-dependabot/.github/workflows/auggie.yml@1a8a061a6b03b70e703fc876971e2917ecaf3eee # main
     with:
       pr-labels: 'debug'
       auggie-config-path: '.auggie.yml'
