@@ -21,7 +21,7 @@ jobs:
           echo "Event: ${{ github.event_name }} | Repo: ${{ github.repository }} | Ref: ${{ github.ref }}"
   test:
     needs: preflight
-    uses: rishitank/auggie-dependabot/.github/workflows/auggie.yml@b293bd9fdcc026efb71351a16a32b2767b5f8e9a # main
+    uses: rishitank/auggie-dependabot/.github/workflows/auggie.yml@321218523aaacd9065d81d4f3d177376d7562c3b # main
     with:
       pr-labels: 'dependencies,auggie,self-test'
       pr-reviewers: ''
